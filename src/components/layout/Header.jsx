@@ -2,6 +2,7 @@ import React from 'react'
 import Logo from '../common/Logo'
 const menuIds = ['about', 'business', 'sustain', 'projects', 'contact', 'news']
 import { useTranslation } from 'react-i18next'
+import '../layout/Header.css'
 
 const Header = () => {
 
