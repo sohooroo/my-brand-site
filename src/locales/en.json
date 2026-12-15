@@ -26,7 +26,7 @@
     },
     "business": {
         "title": "Our Business",
-        "link": "View key projects",
+        "link": "View key projects →",
         "items": [
         { "name": "Materials", "desc": "We compound our own rubber and plastic materials to set the base quality of every part." },
         { "name": "Components", "desc": "We supply automotive sealing and anti-vibration parts to carmakers at home and abroad." },
@@ -42,7 +42,7 @@
     },
     "projects": {
         "title": "Key Projects",
-        "link": "View key projects",
+        "link": "View key projects →",
         "button": "Learn more →",
         "items": [
         { "name": "North America Plant 2", "meta": "Overseas · 2026", "title": "Faster, closer to our customers", "desc": "Our second production base for the North American market. Local production cut lead times in half." },
