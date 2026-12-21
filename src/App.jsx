@@ -1,3 +1,4 @@
+
 import './App.css'
 import Header from './components/layout/Header'
 import Footer from './components/layout/Footer'
@@ -10,17 +11,15 @@ import Recruit from './components/sections/Recruit'
 import News from './components/sections/News'
 import Lenis from 'lenis'
 import { useEffect } from 'react'
-
-
 function App() {
 
   useEffect(()=>{
-    const lenis = new Lenis({
-      duration:1.2,
-      autoRaf:true,
-      anchors:{offset:-70}
-    })
-    return ()=>lenis.destroy()
+      const lenis = new Lenis({
+        duration:1.2,
+        autoRaf:true,
+        anchors:{offset:-70}
+      })
+      return ()=>lenis.destroy()
 
   },[])
 

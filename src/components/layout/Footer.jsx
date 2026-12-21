@@ -3,7 +3,7 @@ import './Footer.css'
 import Logo from '../common/Logo'
 import { useTranslation } from 'react-i18next'
 
-const menuIds = ['about', 'business', 'about', 'sustain', 'projects', 'news', 'contact']
+const menuIds = ['about', 'business', 'about', 'sustain', 'projects','recruit','news'  ]
 
 const Footer = () => {
     const [isOpen, setIsOpen] = useState(false)
@@ -44,51 +44,51 @@ const Footer = () => {
         <footer className='footer'>
         <div className="inner">
             <div className="top">
-                <Logo/>
-                <div className={isOpen? 'family open':'family'}>
-                    <button type='button' onClick={()=>setIsOpen(!isOpen)}>
-                    FAMILY SITE <span className="arrow">⌄</span>
-                    </button>
-                    {isOpen && (
-                    <ul>
-                        {familySites.map((site)=>(
-                        <li key={site}>
-                        <a href="#">{site}</a>
-                        </li>
-                        ))}
-                    </ul>
-                    )}
-                </div>
+            <Logo/>
+            <div className={isOpen? 'family open':'family'}>
+                <button type='button' onClick={()=>setIsOpen(!isOpen)}>
+                FAMILY SITE <span className="arrow"></span>
+                </button>
+                {isOpen && (
+                <ul>
+                    {familySites.map((site)=>(
+                    <li key={site}>
+                    <a href="#">{site}</a>
+                    </li>
+                    ))}
+                </ul>
+                )}
+            </div>
             </div>
             <ul className="fnb">
-                {menus.map((menu, index)=>{
-                    <li key={menu}>
-                        <a href={`#${menuIds[index]}`}>
-                            {menu}
-                        </a>
-                    </li>
-                })}
+            {menus.map((menu,index)=>(
+                <li key={menu}>
+                <a href={`#${menuIds[index]}`}>
+                    {menu}
+                </a>
+                </li>
+            ))}
             </ul>
             <div className="bottom">
-                <address>
-                    {t('footer.address')}
-                    <br />
-                        T. 02-000-0000 · E. contact@hangyeol.co.kr
-                </address>
-                <div className="policy">
-                    <a href="#" className="strong">{t('footer.privacy')}</a>
-                    <a href="#" >{t('footer.terms')}</a>
+            <address>
+                {t('footer.address')}
+                <br />
+                    T. 02-000-0000 · E. contact@hangyeol.co.kr
+            </address>
+            <div className="policy">
+                <a href="#" className="strong">{t('footer.privacy')}</a>
+                <a href="#" >{t('footer.terms')}</a>
             </div>
-        </div>
+            </div>
             <p className="copy">
-                {t('footer.copy')}
+            {t('footer.copy')}
             </p>
-            </div>
-            <a href="#top"
-            onClick={scrollToTop}
-            className={showTop? 'top-btn show':'top-btn'}>
-                TOP
-            </a>
+        </div>
+        <a href="#top"
+        onClick={scrollToTop}
+        className={showTop? 'top-btn show':'top-btn'}>
+            TOP
+        </a>
         </footer>
     )
 }
