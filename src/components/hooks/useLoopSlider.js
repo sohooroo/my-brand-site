@@ -4,8 +4,8 @@ const useLoopSlider = (total) => {
     const [current, setCurrent] = useState(0)
 
 
-    const goNext = () => setCurrent((prev) => (prev + 1) % total.length)
-    const goPrev = () => setCurrent((prev) => ((prev - 1 + total.length)) % total.length)
+    const goNext = () => setCurrent((prev) => (prev + 1) % total)
+    const goPrev = () => setCurrent((prev) => ((prev - 1 + total)) % total)
 
     const getOffset = (index) => {
         let offset = (index - current + total) % total

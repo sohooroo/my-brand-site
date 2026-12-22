@@ -3,7 +3,7 @@ import './Projects.css'
 import SectionTitle from '../common/SectionTitle'
 import { useTranslation } from 'react-i18next'
 import Button from '../common/Button'
-import useInView from '../../hooks/useInView'
+import useInView from '../hooks/useInView'
 
 const projectImage = [
     { img: '/images/project-1.jpg' },

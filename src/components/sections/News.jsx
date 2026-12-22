@@ -1,7 +1,7 @@
 import React, { useTransition } from 'react'
 import './News.css'
 import { useTranslation } from 'react-i18next'
-import useLoopSlider from '../../hooks/useLoopSlider'
+import useLoopSlider from '../hooks/useLoopSlider'
 import SectionTitle from '../common/SectionTitle'
 
 const news = [

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { useTranslation } from 'react-i18next'
 import './Hero.css'
-import useLoopSlider from '../../hooks/useLoopSlider'
+import useLoopSlider from '../hooks/useLoopSlider'
 
 const images = ['/images/hero-1.jpg', '/images/hero-2.jpg', '/images/sustain-2.jpg']
 const DELAY = 5000
@@ -60,8 +60,8 @@ const Hero = () => {
                 onClick={()=>setIsPlaying(!isPlaying)}
                 aria-label={isPlaying ? t('common.pause'):t('common.play')}
                 >{isPlaying? '❚❚' : '▶' }</button>
-                <button type='button' onClick={goPrev} aria-level={t('common.prev')}> ‹ </button>
-                <button type='button' onClick={goNext} aria-level={t('common.next')}> › </button>
+                <button type='button' onClick={goPrev} aria-label={t('common.prev')}> ‹ </button>
+                <button type='button' onClick={goNext} aria-label={t('common.next')}> › </button>
             </div>
             <div className="scroll">SCROLL <span>↓</span></div>
             </div>

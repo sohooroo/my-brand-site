@@ -2,8 +2,8 @@ import React, { useEffect, useState } from 'react'
 import './Sustainability.css'
 import { useTranslation } from 'react-i18next'
 import SectionTitle from '../common/SectionTitle'
-import useLoopSlider from '../../hooks/useLoopSlider'
-import useInView from '../../hooks/useInView.js'
+import useLoopSlider from '../hooks/useLoopSlider'
+import useInView from '../hooks/useInView'
 
 const slides = [
     { img: '/images/sustain-1.jpg' },
@@ -43,14 +43,14 @@ const Sustainability = () => {
     }
 
 
-    useEffect(() => {
-        if (!isPlaying) return
+    // useEffect(() => {
+    //     if (!isPlaying) return
 
-        const timer = setInterval(goPrev, DELAY)
+    //     const timer = setInterval(goPrev, DELAY)
 
-        return () => clearInterval(timer)
+    //     return () => clearInterval(timer)
 
-    }, [isPlaying, current])
+    // }, [isPlaying, current])
 
     return (
         <section className='section sustain' id="sustain">
