@@ -31,7 +31,12 @@ const Business = () => {
                 className={index==activeIndex? 'active':''}
                 onMouseEnter={()=>setActiveIndex(index)}
                 key={item.en}>
+
                 <img src={item.img} alt={item.en} />
+                <span className="num">
+                    {String(index+1).padStart(2,'0')}
+                </span>
+                <span className="icon"/>
                 <div className="text">
                     <p>{item.en}</p>
                     <h3>{texts[index].name}</h3>
