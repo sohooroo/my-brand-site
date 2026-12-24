@@ -76,9 +76,9 @@ color: #6b6b6b;
     .about .desc {
         padding: 0;
     }
-    .section-title h2{
+    /* .section-title h2{
         margin-bottom: 32px;
-    }
+    } */
     .about .stats{
         grid-template-columns: repeat(2,1fr);
         gap: 32px 16px;

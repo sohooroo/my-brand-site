@@ -266,3 +266,37 @@ html.lang-fade .footer {
         padding: 10px 0;
     }
 }
+
+@media (max-width:767px){
+  .inner {
+    padding: 0 20px;
+  }
+  .section p {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+  .section-title {
+    margin-bottom: 10px;
+  }
+  .section-title h2 {
+    margin: 0 0 24px;
+    font-size: 28px;
+    line-height: 1.35;
+  }
+  .section-title .eyebrow {
+    padding-left: 14px;
+  }
+  .section-title .eyebrow::after {
+    left: 0;
+    width: 4px;
+    height: 18px;
+    top: 2px;
+  }
+  .section .inner .btn.sm {
+    top: auto;
+    bottom: 0;
+    font-size: 14px;
+    padding: 4px 0;
+    line-height: 1.2;
+  }
+}
